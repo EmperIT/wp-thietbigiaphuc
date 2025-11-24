@@ -1,0 +1,51 @@
+# ==========================
+# 🔥 1. Ignore WordPress Core
+# ==========================
+/wp-admin/
+/wp-includes/
+
+# ==========================
+# 🔥 2. Ignore WordPress Uploads
+# ==========================
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+
+# ==========================
+# 🔥 3. Ignore plugins không phải do bạn viết
+# ==========================
+/wp-content/plugins/*
+!/wp-content/plugins/your-plugin-name/
+
+# ==========================
+# 🔥 4. Ignore themes không phải do bạn viết
+# ==========================
+/wp-content/themes/*
+!/wp-content/themes/your-theme-name/
+
+# ==========================
+# 🔥 5. Ignore sensitive info
+# ==========================
+wp-config.php
+wp-config-sample.php
+
+# ==========================
+# 🔥 6. Ignore system files
+# ==========================
+.DS_Store
+Thumbs.db
+*.log
+
+# Composer
+/vendor/
+composer.lock
+
+# Node (nếu có build FE)
+/node_modules/
+/dist/
+
+# ==========================
+# IDE/Editor
+# ==========================
+.vscode/
+.idea/
